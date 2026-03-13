@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="KingsSpec.ApiService/KingsSpec.ApiService.csproj" />
+  <Project Path="KingsSpec.AppHost/KingsSpec.AppHost.csproj" />
+  <Project Path="KingsSpec.ServiceDefaults/KingsSpec.ServiceDefaults.csproj" />
+  <Project Path="KingsSpec.Web/KingsSpec.Web.csproj" />
+</Solution>
