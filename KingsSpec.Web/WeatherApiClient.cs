@@ -20,6 +20,7 @@ public class WeatherApiClient(HttpClient httpClient)
         }
 
         return forecasts?.ToArray() ?? [];
+
     }
 }
 
